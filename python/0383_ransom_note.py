@@ -1,4 +1,4 @@
-# Time : O(N + M) / Memory: O(1)
+# Time : O(N + M) | Memory: O(1)
 # Pattern : Hash Map(Dictionary)
 # Note: Dictionary is similar to Map. Using .get(key, initial value) to avoid KeyError
 

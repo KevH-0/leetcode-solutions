@@ -1,4 +1,4 @@
-# Time: O(N) / Space: O(1)
+# Time: O(N) | Space: O(1)
 # Pattern: Linked List  - Fast & Slow two pointers
 # iterate node by while -> until it is not none 
 
